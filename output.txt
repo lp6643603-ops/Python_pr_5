@@ -1,0 +1,20 @@
+1. create a person
+2. create an employee
+3. create a manager
+4. show details
+5. exit
+Enter your choice =  1
+enter your name = laxman
+enter your age = 18
+
+1. create a person
+2. create an employee
+3. create a manager
+4. show details
+5. exit
+Enter your choice =  2
+enter your name = laxman
+enter your age = 18
+enter your id= 1325
+enter your salary 50000
+
